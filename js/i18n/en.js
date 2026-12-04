@@ -21,7 +21,7 @@ window.I18N.en = {
 	'hero.button': 'Visit my GitHub',
 
 	'project1.title': 'Pattern tester',
-	'project1.description': 'This is a simple tool for testing tile pattern textures.\nIt works directly in your browser and doesn\'t require any additional plugins.\n\nYou can change the number of tiles, rotate and scale them to see if everything looks OK or if you missed a pixel somewhere.',
+	'project1.description': 'This is a simple tool for testing tile pattern textures.\nIt works directly in your browser and doesn\'t require any additional plugins.\n\nYou can change the number of tiles, rotate and scale them to see if everything looks OK or if you missed a pixel somewhere.\nAlso, you can install it as a standalone web application.',
 	'project1.link': 'Live demo',
 	'project1.alt': 'Pattern tester screenshot',
 
