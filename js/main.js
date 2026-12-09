@@ -171,6 +171,12 @@
 	 * which also works when index.html is opened from the disk.
 	 */
 	function initGallery() {
+		const styles = document.createElement('link');
+
+		styles.rel = 'stylesheet';
+		styles.href = PHOTOSWIPE_URL + 'photoswipe.css';
+		document.head.appendChild(styles);
+
 		import(PHOTOSWIPE_URL + 'photoswipe-lightbox.esm.min.js')
 			.then(function (module) {
 				const PhotoSwipeLightbox = module.default;
