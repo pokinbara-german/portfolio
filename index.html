@@ -23,7 +23,7 @@
 	<nav class="navbar is-fixed-top" aria-label="main navigation">
 		<div class="container">
 			<div class="navbar-brand">
-				<a class="navbar-item has-text-weight-bold" href="#top" data-i18n="site.name"></a>
+				<a class="navbar-item has-text-weight-bold" href="#top" data-i18n="site.name">Portfolio</a>
 				<a class="navbar-burger" role="button" aria-expanded="false" data-target="main-menu" data-i18n-aria="nav.menu">
 					<span aria-hidden="true"></span>
 					<span aria-hidden="true"></span>
@@ -59,6 +59,15 @@
 		</div>
 	</nav>
 
+	<!-- Warning -->
+	<noscript>
+		<div class="notification is-warning is-light no-js-notice">
+			<div class="container">
+				<p>JavaScript is disabled. The theme and language switches and the screenshot gallery will not work.</p>
+			</div>
+		</div>
+	</noscript>
+
 	<!-- Hero -->
 	<header class="hero page-hero" id="top">
 		<div class="hero-body">
@@ -77,19 +86,22 @@
 
 					<div class="column is-9">
 						<h1 class="title is-1 pb-3" data-i18n="hero.title">Welcome!</h1>
-						<p class="subtitle is-4" data-i18n="hero.subtitle">Hi, I'm German Pokinbara, and this is my portfolio.
-							Here you can take a look at some of my previous projects.
-
+						<p class="subtitle is-4" data-i18n="hero.subtitle">
+							Hi, I'm German Pokinbara, and this is my portfolio.
+							Here you can take a look at some of my previous projects.<br>
+							<br>
 							Some other projects are lost to time or covered by NDAs.
-							Maybe I'll find a way to show them in the future.
-
+							Maybe I'll find a way to show them in the future.<br>
+							<br>
 						</p>
 						<a class="button is-medium hero-button"
 						   href="https://github.com/pokinbara-german"
 						   target="_blank"
 						   rel="noopener noreferrer"
 						   data-i18n="hero.button"
-						>Visit my GitHub</a>
+						>
+							Visit my GitHub
+						</a>
 					</div>
 				</div>
 			</div>
@@ -132,8 +144,14 @@
 					</div>
 
 					<div class="column is-7">
-						<h2 class="title is-3" data-i18n="project1.title"></h2>
-						<p class="content is-medium" data-i18n="project1.description"></p>
+						<h2 class="title is-3" data-i18n="project1.title">Pattern tester</h2>
+						<p class="content is-medium" data-i18n="project1.description">
+							This is a simple tool for testing tile pattern textures.
+							It works directly in your browser and doesn't require any additional plugins.<br>
+							<br>
+							You can change the number of tiles, rotate and scale them to see if everything looks OK or if you missed a pixel somewhere.
+							Also, you can install it as a standalone web application.
+						</p>
 
 						<div class="tags project-tags">
 							<span class="tag is-link is-light">JavaScript</span>
@@ -146,7 +164,9 @@
 						   target="_blank"
 						   rel="noopener noreferrer"
 						   data-i18n="project1.link"
-						></a>
+						>
+							Live demo
+						</a>
 					</div>
 				</div>
 			</div>
@@ -195,8 +215,14 @@
 					</div>
 
 					<div class="column is-7">
-						<h2 class="title is-3" data-i18n="project2.title"></h2>
-						<p class="content is-medium" data-i18n="project2.description"></p>
+						<h2 class="title is-3" data-i18n="project2.title">React social network</h2>
+						<p class="content is-medium" data-i18n="project2.description">
+							React/TypeScript learning project.
+							<br>
+							Implemented user profiles, user search, following, private messaging, and real-time chat using WebSockets.
+							<br><br>
+							The backend was provided by the course and is no longer available.
+						</p>
 
 						<div class="tags project-tags">
 							<span class="tag is-link is-light">JavaScript</span>
@@ -266,8 +292,16 @@
 					</div>
 
 					<div class="column is-7">
-						<h2 class="title is-3" data-i18n="project3.title"></h2>
-						<p class="content is-medium" data-i18n="project3.description"></p>
+						<h2 class="title is-3" data-i18n="project3.title">UMI site template "1C-Easy Webinar"</h2>
+						<p class="content is-medium" data-i18n="project3.description">
+							Landing page template for UMI CMS, developed for its SaaS platform.<br>
+							The design was provided by 1C partners.<br>
+							<br>
+							All blocks and images can be edited using the EiP (Edit in Place) visual editor.<br>
+							The email template sent to users after they submit a form can also be edited using EiP, making it easier for beginners to work with.<br>
+							<br>
+							The template is built using XSLT. Phone and email links are dynamically updated whenever the corresponding form field values change, using MutationObserver.
+						</p>
 
 						<div class="tags project-tags">
 							<span class="tag is-link is-light">JavaScript</span>
@@ -284,7 +318,9 @@
 						   target="_blank"
 						   rel="noopener noreferrer"
 						   data-i18n="project3.link"
-						></a>
+						>
+							Demo site
+						</a>
 					</div>
 				</div>
 			</div>
@@ -333,8 +369,13 @@
 					</div>
 
 					<div class="column is-7">
-						<h2 class="title is-3" data-i18n="project5.title"></h2>
-						<p class="content is-medium" data-i18n="project5.description"></p>
+						<h2 class="title is-3" data-i18n="project5.title">UMI site template "1C GRM"</h2>
+						<p class="content is-medium" data-i18n="project5.description">
+							Landing page template for UMI CMS, developed for its SaaS platform.<br>
+							The design was provided by 1C partners.<br>
+							<br>
+							Includes all the features of the previous template. Its key differences are a more subtle design, links to landing page sections in the header, product cards with tab-based filtering, dynamic hover effects, and a carousel implemented using Glider.js.
+						</p>
 
 						<div class="tags project-tags">
 							<span class="tag is-link is-light">JavaScript</span>
@@ -352,7 +393,9 @@
 						   target="_blank"
 						   rel="noopener noreferrer"
 						   data-i18n="project5.link"
-						></a>
+						>
+							Demo site
+						</a>
 					</div>
 				</div>
 			</div>
@@ -411,8 +454,13 @@
 					</div>
 
 					<div class="column is-7">
-						<h2 class="title is-3" data-i18n="project6.title"></h2>
-						<p class="content is-medium" data-i18n="project6.description"></p>
+						<h2 class="title is-3" data-i18n="project6.title">NID-Report</h2>
+						<p class="content is-medium" data-i18n="project6.description">
+							Electronic reporting system for internal use at Herzen State Pedagogical University.<br>
+							The system allowed users to create new report forms and generate reports using a built-in form builder. The workload of calculating metrics was distributed across individual records in separate data cards.<br>
+							<br>
+							The system was available both as a web application and as a desktop application.
+						</p>
 
 						<div class="tags project-tags">
 							<span class="tag is-link is-light">ActionScript 3</span>
@@ -481,8 +529,15 @@
 					</div>
 
 					<div class="column is-7">
-						<h2 class="title is-3" data-i18n="project7.title"></h2>
-						<p class="content is-medium" data-i18n="project7.description"></p>
+						<h2 class="title is-3" data-i18n="project7.title">Lofters studio website</h2>
+						<p class="content is-medium" data-i18n="project7.description">
+							A simple one-page website for the studio, showcasing the projects it had at the time.<br>
+							<br>
+							Additional information about each project is displayed in Bootstrap modals.<br>
+							Blueimp Gallery is used to display screenshots of the 3D project.<br>
+							<br>
+							I was fully responsible for the website design, frontend development, and image selection.
+						</p>
 
 						<div class="tags project-tags">
 							<span class="tag is-link is-light">HTML 5</span>
@@ -497,7 +552,9 @@
 						   target="_blank"
 						   rel="noopener noreferrer"
 						   data-i18n="project7.link"
-						></a>
+						>
+							View archived version
+						</a>
 					</div>
 				</div>
 			</div>
@@ -506,7 +563,7 @@
 		<!-- Tags Cloud -->
 		<section class="section tech-cloud" id="tech-cloud" hidden>
 			<div class="container has-text-centered">
-				<h2 class="title is-4" data-i18n="cloud.title"></h2>
+				<h2 class="title is-4" data-i18n="cloud.title">Used technologies</h2>
 				<div class="tech-cloud-tags" id="tech-cloud-tags"></div>
 			</div>
 		</section>
@@ -515,7 +572,7 @@
 
 	<!-- Footer -->
 	<footer class="footer has-text-centered">
-		<p>&copy; <span id="year"></span> <span data-i18n="owner.name"></span></p>
+		<p>&copy; <span id="year">2026</span> <span data-i18n="owner.name">German Pokinbara</span></p>
 	</footer>
 
 	<!-- Translations -->

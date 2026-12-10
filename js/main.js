@@ -33,8 +33,8 @@
 
 	/**
 	 * Returns translation or key if it is not presented in translations.
-	 * @param {string} key - translation key
-	 * @returns {string}
+	 * @param {String} key - translation key
+	 * @returns {String}
 	 */
 	function translation(key) {
 		let dictionary = window.I18N[currentLang] || {};
@@ -70,8 +70,29 @@
 	}
 
 	/**
+	 * Replaces all \n to <br> and sets text to DOM element
+	 * @param {Element} element - any DOM element
+	 * @param {String} text - any text
+	 */
+	function setText(element, text) {
+		const lines = text.split('\n');
+
+		element.textContent = '';
+
+		lines.forEach(function (line, index) {
+			if (index > 0) {
+				element.appendChild(document.createElement('br'));
+			}
+
+			if (typeof line === 'string') {
+				element.appendChild(document.createTextNode(line));
+			}
+		});
+	}
+
+	/**
 	 * Sets translated strings everywhere.
-	 * @param {string} lang - alpha2 language name
+	 * @param {String} lang - alpha2 language name
 	 */
 	function applyLanguage(lang) {
 		currentLang = window.I18N[lang] ? lang : DEFAULT_LANG;
@@ -80,7 +101,7 @@
 		document.title = translation('meta.title');
 
 		document.querySelectorAll('[data-i18n]').forEach(function (element) {
-			element.textContent = translation(element.getAttribute('data-i18n'));
+			setText(element, translation(element.getAttribute('data-i18n')));
 		});
 
 		document.querySelectorAll('[data-i18n-alt]').forEach(function (element) {

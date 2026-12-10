@@ -135,12 +135,6 @@ html {
 	background: linear-gradient(135deg, var(--bulma-scheme-main) 0%, #1b7f8c 100%);
 }
 
-.page-hero .title,
-.page-hero .subtitle {
-	color: var(--hero-text-color);
-	white-space: pre-line;
-}
-
 .page-hero .button.hero-button {
 	background-color: transparent;
 	border-color: var(--hero-text-color);
@@ -191,9 +185,6 @@ html {
 	padding-top: 4.5rem;
 	padding-bottom: 4.5rem;
 	background-color: var(--bulma-scheme-main);
-	.content {
-		white-space: pre-line;
-	}
 	.project-tags {
 		margin-top: 1rem;
 	}
@@ -290,6 +281,10 @@ html {
 	padding-top: 3rem;
 	padding-bottom: 3rem;
 	background-color: var(--bulma-scheme-main-bis);
+
+	&[hidden] {
+	display: none;
+}
 }
 
 .tech-cloud-tags {
